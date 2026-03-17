@@ -1,0 +1,27 @@
+<div class="login-container">
+  <h2>🔐 Login</h2>
+  
+  <!-- Form fields with Angular two-way binding -->
+  <div class="form-group">
+    <label for="username">Username</label>
+    <input id="username" type="text" [(ngModel)]="username" placeholder="Enter username" />
+  </div>
+  
+  <div class="form-group">
+    <label for="password">Password</label>
+    <input id="password" type="password" [(ngModel)]="password" placeholder="Enter password" />
+  </div>
+
+  <!-- Buttons -->
+  <button (click)="onLogin()" [disabled]="!username || !password" *ngIf="!isLoggedIn">
+    Login
+  </button>
+  <button (click)="onLogout()" class="logout-btn" *ngIf="isLoggedIn">
+    Logout
+  </button>
+
+  <!-- Message display -->
+  <div *ngIf="message" class="message" [class.success]="isLoggedIn" [class.error]="!isLoggedIn">
+    {{ message }}
+  </div>
+</div>

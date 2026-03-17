@@ -1,0 +1,68 @@
+/* Login Page Styles */
+
+.login-page {
+  min-height: 100vh;
+  position: relative;
+}
+
+#auth-mfe-container {
+  /* Angular MFE will render here with its own styles */
+}
+
+.error-container {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  background: #fff5f5;
+  border: 2px solid #feb2b2;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.error-container h2 {
+  color: #c53030;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.error-container p {
+  color: #742a2a;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.error-container code {
+  display: block;
+  padding: 12px;
+  background: #2d3748;
+  color: #48bb78;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.temp-login-helper {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 1000;
+}
+
+.temp-login-btn {
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s;
+}
+
+.temp-login-btn:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}

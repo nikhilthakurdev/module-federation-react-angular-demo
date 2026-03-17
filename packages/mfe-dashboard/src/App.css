@@ -1,0 +1,47 @@
+/* Global reset for body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* App container - Standalone mode wrapper */
+.app {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* Header section for standalone mode */
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-header h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+/* Note: DashboardWidget has its own styling in DashboardWidget.css */
+/* We don't style it here to maintain component encapsulation */
+
+ 
