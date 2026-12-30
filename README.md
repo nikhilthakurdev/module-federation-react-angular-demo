@@ -177,8 +177,6 @@ microfront-end-federation-demo/
 │       ├── webpack.config.js     # Exposes DashboardWidget
 │       └── package.json
 │
-├── INTERVIEW_WALKTHROUGH.md      # Detailed interview guide
-├── INTERVIEW_QUESTIONS.md        # 250+ Q&A
 ├── MODULE_FEDERATION_FLOW_DOCUMENTATION.md
 └── package.json                  # Root workspace config
 ```
@@ -253,8 +251,6 @@ useEffect(() => {
 
 ## 📚 Documentation
 
-- **[INTERVIEW_WALKTHROUGH.md](./INTERVIEW_WALKTHROUGH.md)** - Complete guide for technical interviews
-- **[INTERVIEW_QUESTIONS.md](./INTERVIEW_QUESTIONS.md)** - 250+ interview Q&A
 - **[MODULE_FEDERATION_FLOW_DOCUMENTATION.md](./MODULE_FEDERATION_FLOW_DOCUMENTATION.md)** - Detailed technical flow
 
 ## 🎓 Learning Resources
